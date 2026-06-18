@@ -1,0 +1,35 @@
+h1{
+    color: red;
+    margin-left: 37.5%;
+}
+p{
+    color: yellow;
+}
+body{
+    
+    background-image: -moz-linear-gradient(red);
+}
+h2{
+    color: white;
+}
+.box1{
+    align-items: center;
+    border: 5px;
+    border-color: black;
+    margin-left: 37.5%;
+    border-style: solid;
+    padding: 50px;
+    box-sizing:content-box;
+    width: 100%;
+}
+.main{
+    display: flex;
+    padding: 100px;
+    padding-left: 350px;
+    padding-right: 350px;
+}
+.image{
+    object-fit: cover;
+    flex: 1 ;
+    align-content: ;
+}

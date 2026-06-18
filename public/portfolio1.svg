@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%" fill="none">
+  <!-- Soft background or canvas texture lines -->
+  <line x1="100" y1="150" x2="100" y2="850" stroke="#f0f0f0" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="700" y1="150" x2="700" y2="850" stroke="#f0f0f0" stroke-width="1" stroke-dasharray="2 4"/>
+  
+  <!-- Outer hand-drawn frame -->
+  <rect x="50" y="50" width="700" height="900" rx="4" stroke="#ebebeb" stroke-width="1" />
+  
+  <!-- Minimalist Sketch of Portrait of Young Woman sketching -->
+  <g stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <!-- Hair outline - soft organic contours -->
+    <path d="M 320 200 C 260 220, 240 280, 250 360 C 260 420, 280 480, 310 520" stroke-width="1.2"/>
+    <path d="M 480 200 C 540 220, 560 280, 550 360 C 540 420, 520 480, 490 520" stroke-width="1.2"/>
+    
+    <!-- Hair strands and back head drawing -->
+    <path d="M 320 200 C 350 180, 450 180, 480 200 C 490 190, 520 240, 500 280" />
+    <path d="M 280 260 C 310 230, 390 220, 430 240" stroke-opacity="0.5"/>
+    <path d="M 270 320 C 300 290, 320 350, 340 400" stroke-opacity="0.3"/>
+    <path d="M 530 320 C 500 290, 480 350, 460 400" stroke-opacity="0.3"/>
+    
+    <!-- Forehead & face outline -->
+    <path d="M 370 240 C 350 260, 345 320, 340 370 C 335 410, 340 450, 360 480 C 390 520, 410 520, 440 480 C 460 450, 465 410, 460 370 C 455 320, 450 260, 430 240" stroke-width="1.8"/>
+    
+    <!-- Symmetrical yet hand-drawn eyebrows -->
+    <path d="M 360 330 C 370 325, 385 325, 395 332" stroke-width="2"/>
+    <path d="M 440 332 C 415 325, 430 325, 405 330" stroke-width="2" /> <!-- Left & Right Eyebrow -->
+    <path d="M 440 330 C 430 325, 415 325, 405 332" stroke-width="2"/>
+    
+    <!-- Eyelids and eyes (gaze slightly downwards and thoughtful) -->
+    <path d="M 362 345 C 370 340, 385 340, 392 347" stroke-width="1.8"/>
+    <path d="M 368 348 C 375 352, 385 352, 388 348" stroke-opacity="0.6"/>
+    <!-- Pupil centered downwards -->
+    <ellipse cx="379" cy="346" rx="3" ry="2" fill="#1a1a1a"/>
+    
+    <path d="M 438 345 C 430 340, 415 340, 408 347" stroke-width="1.8"/>
+    <path d="M 432 348 C 425 352, 415 352, 412 348" stroke-opacity="0.6"/>
+    <!-- Pupil centered downwards -->
+    <ellipse cx="421" cy="346" rx="3" ry="2" fill="#1a1a1a"/>
+    
+    <!-- Delicate nose outline -->
+    <path d="M 400 335 L 400 395 C 400 402, 392 405, 396 408 C 400 410, 404 410, 404 408" stroke-width="1.5" />
+    <path d="M 390 404 C 392 402, 398 406, 400 406 C 402 406, 408 402, 410 404" stroke-opacity="0.5"/>
+    
+    <!-- Lips - serene and subtle, slight separation -->
+    <path d="M 382 435 C 390 432, 410 432, 418 435" stroke-width="1.8"/>
+    <path d="M 380 436 C 390 442, 410 442, 420 436" stroke-width="1.2" />
+    <path d="M 392 436 C 396 438, 404 438, 408 436" fill="#1a1a1a" opacity="0.1"/>
+    
+    <!-- Chin and jawline refinements -->
+    <path d="M 345 420 C 348 450, 355 490, 400 510 C 445 490, 452 450, 455 420" stroke-opacity="0.4"/>
+    
+    <!-- Ear outlines -->
+    <path d="M 341 350 C 330 360, 330 390, 341 400" />
+    <path d="M 459 350 C 470 360, 470 390, 459 400" />
+    
+    <!-- Neck and collarbones -->
+    <path d="M 370 500 L 370 560" stroke-opacity="0.3"/>
+    <path d="M 430 500 L 430 560" stroke-opacity="0.3"/>
+    <path d="M 330 570 C 360 580, 440 580, 470 570" stroke-width="1"/>
+    
+    <!-- Shoulders and torso outline (artist body slightly rotated) -->
+    <path d="M 270 560 C 230 600, 200 680, 180 720 L 180 950 L 620 950 L 620 720 C 600 680, 570 600, 530 560" stroke-width="1.5" />
+    
+    <!-- Sketchbook in hand (held at the bottom, strictly rising from the absolute edge) -->
+    <!-- Spiral notebook binder ring elements -->
+    <path d="M 250 780 L 550 780" stroke-width="1.8" />
+    <path d="M 250 780 L 250 950 L 550 950 L 550 780 Z" stroke-width="2" fill="#ffffff" fill-opacity="0.9" />
+    
+    <!-- Spiral binder rings -->
+    <path d="M 280 770 C 280 760, 290 760, 290 770 L 290 785 C 290 795, 280 795, 280 785 Z" fill="#333" stroke-width="1" />
+    <path d="M 320 770 C 320 760, 330 760, 330 770 L 330 785 C 330 795, 320 795, 320 785 Z" fill="#333" stroke-width="1" />
+    <path d="M 360 770 C 360 760, 370 760, 370 770 L 370 785 C 370 795, 360 795, 360 785 Z" fill="#333" stroke-width="1" />
+    <path d="M 400 770 C 400 760, 410 760, 410 770 L 410 785 C 410 795, 400 795, 400 785 Z" fill="#333" stroke-width="1" />
+    <path d="M 440 770 C 440 760, 450 760, 450 770 L 450 785 C 450 795, 440 795, 440 785 Z" fill="#333" stroke-width="1" />
+    <path d="M 480 770 C 480 760, 490 760, 490 770 L 490 785 C 490 795, 480 795, 480 785 Z" fill="#333" stroke-width="1" />
+    <path d="M 520 770 C 520 760, 530 760, 530 770 L 530 785 C 530 795, 520 795, 520 785 Z" fill="#333" stroke-width="1" />
+    
+    <!-- Hand holding pencil sketching onto the page -->
+    <!-- Sketch hand outline -->
+    <path d="M 500 850 C 490 840, 470 820, 460 830 C 450 840, 470 870, 485 885 L 515 885 Z" fill="#ffffff" stroke-width="1.5" />
+    <!-- Drawing Pencil held diagonally -->
+    <path d="M 430 810 L 475 845" stroke-width="3" />
+    <path d="M 425 805 L 430 810" stroke-width="1" fill="#1a1a1a" />
+    
+    <!-- Stylized emerging shading lines at the bottom -->
+    <path d="M 120 950 L 120 920" stroke-opacity="0.2" />
+    <path d="M 140 950 L 140 890" stroke-opacity="0.15" />
+    <path d="M 160 950 L 160 910" stroke-opacity="0.15" />
+    <path d="M 180 950 L 180 870" stroke-opacity="0.2" />
+    <path d="M 220 950 L 220 930" stroke-opacity="0.1" />
+    <path d="M 580 950 L 580 880" stroke-opacity="0.15" />
+    <path d="M 600 950 L 600 910" stroke-opacity="0.2" />
+    <path d="M 640 950 L 640 890" stroke-opacity="0.1" />
+  </g>
+</svg>
